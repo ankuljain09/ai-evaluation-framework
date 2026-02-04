@@ -1,0 +1,42 @@
+[
+  {
+    "query": "What is the total number of approved projects and the total grant amount as of September 30, 2011?",
+    "golden_answer": "11 projects, $69.8 million"
+  },
+  {
+    "query": "Which region has received the highest amount of grant funding for approved projects?",
+    "golden_answer": "Asia ($26.8 million)"
+  },
+  {
+    "query": "List the distinct sectors funded by the approved projects.",
+    "golden_answer": "Food Security, Rural Development, Water Management, Coastal Management, Disaster Risk Reduction"
+  },
+  {
+    "query": "Which Implementing Entities are managing the 11 approved projects?",
+    "golden_answer": "UNDP (United Nations Development Programme), WFP (World Food Programme), CSE (Centre de Suivi Ecologique)"
+  },
+  {
+    "query": "Provide the list of countries in the Asia region with approved projects.",
+    "golden_answer": "Maldives, Mongolia, Pakistan, Solomon Islands, Turkmenistan"
+  },
+  {
+    "query": "What is the specific sector and grant amount for the approved project in Honduras?",
+    "golden_answer": "Sector: Water Management, Grant Amount: $4,680,000"
+  },
+  {
+    "query": "Which Adaptation Fund Results Framework Outcome has the largest amount of grant money programmed?",
+    "golden_answer": "Outcome 5: Increased ecosystem resilience in response to climate change and variability-induced stress ($28.2 million)"
+  },
+  {
+    "query": "What are the total execution costs and entity fees for the approved projects?",
+    "golden_answer": "Execution Costs: $5.4 million, Entity Fees: $5.2 million"
+  },
+  {
+    "query": "List the countries with endorsed project concepts in the Latin America and Caribbean region.",
+    "golden_answer": "Jamaica, Uruguay, Argentina, El Salvador, Guatemala"
+  },
+  {
+    "query": "Which endorsed project concept requested the highest grant amount?",
+    "golden_answer": "Jamaica ($9,965,000)"
+  }
+]

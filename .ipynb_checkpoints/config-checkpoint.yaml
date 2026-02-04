@@ -1,0 +1,32 @@
+project:
+  id: "neeraj-argolis-project"
+  location: "us" # Search App Location
+  eval_location: "us-central1" # Vertex AI Eval Location
+
+agent:
+  source_engine_id: "demo-app_1768904147499"
+  search_engine_id: "demo-app_1768904147499" # The Agent ID to evaluate
+
+evaluation:
+  dataset_path: "eval_dataset.json"
+  #output_file: "evaluation_report.json"
+  output_file: "evaluation_report.csv"
+  type: "vertex_ai_eval" # Options: "vertex_ai_eval" or "llm_custom"
+  
+  # Vertex AI specific settings
+  vertex_metrics: 
+    - "summarization_quality"
+    - "question_answering_quality"
+  
+  # Custom LLM settings (if using llm_custom)
+  llm_model: "gemini-2.5-flash"
+
+decision_criteria:
+  # Score needed for a single question to be considered "Passed"
+  individual_pass_threshold: 2.0
+  
+  # % of questions that must pass for a "Go"
+  required_pass_rate_percent: 65.0
+  
+  # Global average score required for a "Go"
+  required_average_score: 2.5

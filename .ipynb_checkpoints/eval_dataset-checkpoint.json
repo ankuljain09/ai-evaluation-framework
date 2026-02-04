@@ -1,0 +1,14 @@
+[
+  {
+    "query": "What is the total number of approved projects and the total grant amount as of September 30, 2011?",
+    "golden_answer": "11 projects, $69.8 million"
+  },
+  {
+    "query": "Which region has received the highest amount of grant funding for approved projects?",
+    "golden_answer": "Asia ($26.8 million)"
+  },
+  {
+    "query": "Provide the list of countries in the Asia region with approved projects.",
+    "golden_answer": "Maldives, Mongolia, Pakistan, Solomon Islands, Turkmenistan"
+  }
+]
